@@ -111,8 +111,8 @@
       "varieties": [
         {
           "id": "variety-1",
-          "name": "Variedad 1",
-          "imageUrl": "https://www.flowerpower.mk/images/strains/mimosa.png",
+          "name": "24K Gold",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles%2FClub%20Smoke%20Kings%2Fvariedades%2F24k-gold.jpg",
           "type": "Sativa",
           "effects": {
             "relajado": 35,
@@ -145,7 +145,7 @@
         {
           "id": "variety-1",
           "name": "24K Gold",
-          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles%2FClub%20Smoke%20Kings%2Fvariedades%2F24k-gold.jpg",
+          "imageUrl": "https://www.flowerpower.mk/images/strains/apple-fritter.png",
           "type": "Sativa",
           "effects": {
             "relajado": 35,
