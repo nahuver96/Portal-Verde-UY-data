@@ -112,7 +112,7 @@
         {
           "id": "variety-1",
           "name": "24K Gold",
-          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles%2FClub%20Smoke%20Kings%2Fvariedades%2F24k-gold.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/24k-gold.png",
           "type": "Sativa",
           "effects": {
             "relajado": 35,
@@ -122,8 +122,38 @@
         },
         {
           "id": "variety-2",
-          "name": "Variedad 2",
-          "imageUrl": "https://www.flowerpower.mk/images/strains/apple-fritter.png",
+          "name": "Baywatch",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/baywatch.png",
+          "type": "Indica",
+          "effects": {
+            "relajado": 20,
+            "feliz": 90,
+            "creativo": 95
+          }
+          {
+          "id": "variety-2",
+          "name": "Amnesia Kush",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/amnesia-kush.png",
+          "type": "Indica",
+          "effects": {
+            "relajado": 20,
+            "feliz": 90,
+            "creativo": 95
+          }
+          {
+          "id": "variety-2",
+          "name": "Californian Orange",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/californian-orange.png",
+          "type": "Indica",
+          "effects": {
+            "relajado": 20,
+            "feliz": 90,
+            "creativo": 95
+          }
+          {
+          "id": "variety-2",
+          "name": "Obama's Dog",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/obamas-dog.jpg",
           "type": "Indica",
           "effects": {
             "relajado": 20,
