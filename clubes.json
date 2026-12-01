@@ -130,8 +130,9 @@
             "feliz": 90,
             "creativo": 95
           }
-          {
-          "id": "variety-2",
+        },
+        {
+          "id": "variety-3",
           "name": "Amnesia Kush",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/amnesia-kush.png",
           "type": "Indica",
@@ -140,8 +141,9 @@
             "feliz": 90,
             "creativo": 95
           }
-          {
-          "id": "variety-2",
+        },
+        {
+          "id": "variety-4",
           "name": "Californian Orange",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/californian-orange.png",
           "type": "Indica",
@@ -150,8 +152,9 @@
             "feliz": 90,
             "creativo": 95
           }
-          {
-          "id": "variety-2",
+        },
+        {
+          "id": "variety-5",
           "name": "Obama's Dog",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/obamas-dog.jpg",
           "type": "Indica",
