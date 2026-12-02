@@ -7,12 +7,12 @@
       "logoUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Griffin/perfil.png",
       "department": "San José",
       "phone": "+598 99 000 000",
-      "openingTime": "10:00",
-      "closingTime": "21:00",
+      "openingTime": "09:00",
+      "closingTime": "18:00",
       "varieties": [
         {
           "id": "variety-1",
-          "name": "Variedad 1",
+          "name": "Mimosa",
           "imageUrl": "https://www.flowerpower.mk/images/strains/mimosa.png",
           "type": "Sativa",
           "effects": {
@@ -23,7 +23,7 @@
         },
         {
           "id": "variety-2",
-          "name": "Variedad 2",
+          "name": "Apple Fritter",
           "imageUrl": "https://www.flowerpower.mk/images/strains/apple-fritter.png",
           "type": "Indica",
           "effects": {
@@ -45,8 +45,8 @@
       "varieties": [
         {
           "id": "variety-1",
-          "name": "Variedad 1",
-          "imageUrl": "https://www.flowerpower.mk/images/strains/mimosa.png",
+          "name": "Super Buff Cherry",
+          "imageUrl": "https://www.flowerpower.mk/images/strains/super-buff-cherry.png",
           "type": "Sativa",
           "effects": {
             "relajado": 35,
@@ -56,8 +56,8 @@
         },
         {
           "id": "variety-2",
-          "name": "Variedad 2",
-          "imageUrl": "https://www.flowerpower.mk/images/strains/apple-fritter.png",
+          "name": "Cheese Cake",
+          "imageUrl": "https://www.flowerpower.mk/images/strains/cheese-cake.png",
           "type": "Indica",
           "effects": {
             "relajado": 20,
@@ -79,7 +79,7 @@
         {
           "id": "variety-1",
           "name": "Variedad 1",
-          "imageUrl": "https://www.flowerpower.mk/images/strains/mimosa.png",
+          "imageUrl": "https://www.flowerpower.mk/images/strains/blue-gelato.png",
           "type": "Sativa",
           "effects": {
             "relajado": 35,
@@ -177,7 +177,7 @@
       "varieties": [
         {
           "id": "variety-1",
-          "name": "24K Gold",
+          "name": "Apple Fritter",
           "imageUrl": "https://www.flowerpower.mk/images/strains/apple-fritter.png",
           "type": "Sativa",
           "effects": {
@@ -188,8 +188,8 @@
         },
         {
           "id": "variety-2",
-          "name": "Variedad 2",
-          "imageUrl": "https://www.flowerpower.mk/images/strains/apple-fritter.png",
+          "name": "White Runtz",
+          "imageUrl": "https://www.flowerpower.mk/images/strains/white-runtz.png",
           "type": "Indica",
           "effects": {
             "relajado": 20,
