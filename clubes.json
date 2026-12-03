@@ -163,6 +163,50 @@
             "feliz": 75,
             "creativo": 32
           }
+        },
+        {
+          "id": "variety-6",
+          "name": "Forbidden",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/forbidden.png",
+          "type": "70% Indica/30% Sativa",
+          "effects": {
+            "relajado": 80,
+            "feliz": 68,
+            "creativo": 35
+          }
+        },
+        {
+          "id": "variety-7",
+          "name": "Gelatto",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/gelatto.png",
+          "type": "Equilibrada",
+          "effects": {
+            "relajado": 74,
+            "feliz": 76,
+            "creativo": 58
+          }
+        },
+        {
+          "id": "variety-8",
+          "name": "Head Punch",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/head-punch.png",
+          "type": "Equilibrada",
+          "effects": {
+            "relajado": 65,
+            "feliz": 75,
+            "creativo": 62
+          }
+        },
+        {
+          "id": "variety-9",
+          "name": "Where's My Bike",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/where-my-bike.png",
+          "type": "20% Indica/80% Sativa",
+          "effects": {
+            "relajado": 42,
+            "feliz": 76,
+            "creativo": 68
+          }
         }
       ]
     },
