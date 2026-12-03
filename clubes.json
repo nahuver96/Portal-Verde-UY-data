@@ -12,24 +12,46 @@
       "varieties": [
         {
           "id": "variety-1",
-          "name": "Mimosa",
-          "imageUrl": "https://www.flowerpower.mk/images/strains/mimosa.png",
-          "type": "Sativa",
+          "name": "25K",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Griffin/variedades/25K.png",
+          "type": "60% Indica/40% Sativa",
           "effects": {
-            "relajado": 30,
-            "feliz": 80,
-            "creativo": 60
+            "relajado": 72,
+            "feliz": 63,
+            "creativo": 45
           }
         },
         {
           "id": "variety-2",
-          "name": "Apple Fritter",
-          "imageUrl": "https://www.flowerpower.mk/images/strains/apple-fritter.png",
-          "type": "Indica",
+          "name": "Peach",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Griffin/variedades/peach.png",
+          "type": "60% Indica/40% Sativa",
           "effects": {
-            "relajado": 20,
-            "feliz": 90,
-            "creativo": 95
+            "relajado": 72,
+            "feliz": 74,
+            "creativo": 48
+          }
+        },
+        {
+          "id": "variety-3",
+          "name": "Tangie",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Griffin/variedades/tangie.png",
+          "type": "30% Indica/70% Sativa",
+          "effects": {
+            "relajado": 38,
+            "feliz": 78,
+            "creativo": 72
+          }
+        },
+        {
+          "id": "variety-4",
+          "name": "Tropical",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Griffin/variedades/tropical.png",
+          "type": "40% Indica/60% Sativa",
+          "effects": {
+            "relajado": 45,
+            "feliz": 78,
+            "creativo": 68
           }
         }
       ]
