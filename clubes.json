@@ -113,55 +113,55 @@
           "id": "variety-1",
           "name": "24K Gold",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/24k-gold.png",
-          "type": "Sativa",
+          "type": "60% Indica/40% Sativa",
           "effects": {
-            "relajado": 35,
-            "feliz": 95,
-            "creativo": 85
+            "relajado": 72,
+            "feliz": 63,
+            "creativo": 45
           }
         },
         {
           "id": "variety-2",
           "name": "Baywatch",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/baywatch.png",
-          "type": "Indica",
+          "type": "80% Indica/20% Sativa",
           "effects": {
-            "relajado": 20,
-            "feliz": 90,
-            "creativo": 95
+            "relajado": 80,
+            "feliz": 65,
+            "creativo": 30
           }
         },
         {
           "id": "variety-3",
           "name": "Amnesia Kush",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/amnesia-kush.png",
-          "type": "Indica",
+          "type": "Equilibrada",
           "effects": {
-            "relajado": 20,
-            "feliz": 90,
-            "creativo": 95
+            "relajado": 60,
+            "feliz": 70,
+            "creativo": 58
           }
         },
         {
           "id": "variety-4",
           "name": "Californian Orange",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/californian-orange.png",
-          "type": "Indica",
+          "type": "Equilibrada",
           "effects": {
-            "relajado": 20,
-            "feliz": 90,
-            "creativo": 95
+            "relajado": 62,
+            "feliz": 75,
+            "creativo": 55
           }
         },
         {
           "id": "variety-5",
           "name": "Obama's Dog",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/obamas-dog.png",
-          "type": "Indica",
+          "type": "70% Indica/30% Sativa",
           "effects": {
-            "relajado": 20,
-            "feliz": 90,
-            "creativo": 95
+            "relajado": 82,
+            "feliz": 75,
+            "creativo": 32
           }
         }
       ]
