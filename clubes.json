@@ -100,8 +100,8 @@
       "varieties": [
         {
           "id": "variety-1",
-          "name": "Variedad 1",
-          "imageUrl": "https://www.flowerpower.mk/images/strains/blue-gelato.png",
+          "name": "Cherrywanna",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Sea%20of%20Green/variedades/cherrywanna.png",
           "type": "Sativa",
           "effects": {
             "relajado": 35,
@@ -111,8 +111,41 @@
         },
         {
           "id": "variety-2",
-          "name": "Variedad 2",
-          "imageUrl": "https://www.flowerpower.mk/images/strains/apple-fritter.png",
+          "name": "Ice Cream Cake",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Sea%20of%20Green/variedades/icecream-cake.png",
+          "type": "Sativa",
+          "effects": {
+            "relajado": 35,
+            "feliz": 95,
+            "creativo": 85
+          }
+        },
+        {
+          "id": "variety-3",
+          "name": "Kong's Krush",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Sea%20of%20Green/variedades/kongs-krush.png",
+          "type": "Sativa",
+          "effects": {
+            "relajado": 35,
+            "feliz": 95,
+            "creativo": 85
+          }
+        },
+        {
+          "id": "variety-4",
+          "name": "Mind Flayer",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Sea%20of%20Green/variedades/mind-flayer.png",
+          "type": "Sativa",
+          "effects": {
+            "relajado": 35,
+            "feliz": 95,
+            "creativo": 85
+          }
+        },
+        {
+          "id": "variety-5",
+          "name": "Tropicanna Cookies",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Sea%20of%20Green/variedades/tropicanna-cookies.png",
           "type": "Indica",
           "effects": {
             "relajado": 20,
