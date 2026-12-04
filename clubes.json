@@ -6,7 +6,7 @@
       "name": "Club Griffin",
       "logoUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Griffin/perfil.png",
       "department": "San José",
-      "phone": "+598 99 000 000",
+      "phone": "+598 96 659 956",
       "openingTime": "09:00",
       "closingTime": "18:00",
       "varieties": [
@@ -102,55 +102,55 @@
           "id": "variety-1",
           "name": "Cherrywanna",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Sea%20of%20Green/variedades/cherrywanna.png",
-          "type": "Sativa",
+          "type": "65% Indica/35% Sativa",
           "effects": {
-            "relajado": 35,
-            "feliz": 95,
-            "creativo": 85
+            "relajado": 80,
+            "feliz": 65,
+            "creativo": 35
           }
         },
         {
           "id": "variety-2",
           "name": "Ice Cream Cake",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Sea%20of%20Green/variedades/icecream-cake.png",
-          "type": "Sativa",
+          "type": "75% Indica/25% Sativa",
           "effects": {
-            "relajado": 35,
-            "feliz": 95,
-            "creativo": 85
+            "relajado": 85,
+            "feliz": 72,
+            "creativo": 30
           }
         },
         {
           "id": "variety-3",
           "name": "Kong's Krush",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Sea%20of%20Green/variedades/kongs-krush.png",
-          "type": "Sativa",
+          "type": "60% Indica/40% Sativa",
           "effects": {
-            "relajado": 35,
-            "feliz": 95,
-            "creativo": 85
+            "relajado": 82,
+            "feliz": 68,
+            "creativo": 35
           }
         },
         {
           "id": "variety-4",
           "name": "Mind Flayer",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Sea%20of%20Green/variedades/mind-flayer.png",
-          "type": "Sativa",
+          "type": "Equilibrada",
           "effects": {
-            "relajado": 35,
-            "feliz": 95,
-            "creativo": 85
+            "relajado": 78,
+            "feliz": 65,
+            "creativo": 32
           }
         },
         {
           "id": "variety-5",
           "name": "Tropicanna Cookies",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Sea%20of%20Green/variedades/tropicanna-cookies.png",
-          "type": "Indica",
+          "type": "35% Indica/65% Sativa",
           "effects": {
-            "relajado": 20,
-            "feliz": 90,
-            "creativo": 95
+            "relajado": 45,
+            "feliz": 80,
+            "creativo": 70
           }
         }
       ]
