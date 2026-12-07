@@ -138,7 +138,7 @@
           "id": "variety-4",
           "name": "Mind Flayer",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Sea%20of%20Green/variedades/mind-flayer.png",
-          "type": "Equilibrada",
+          "type": "60% Indica/40% Sativa",
           "effects": {
             "relajado": 78,
             "feliz": 65,
@@ -149,7 +149,7 @@
           "id": "variety-5",
           "name": "Tropicanna Cookies",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Sea%20of%20Green/variedades/tropicanna-cookies.png",
-          "type": "35% Indica/65% Sativa",
+          "type": "30% Indica/70% Sativa",
           "effects": {
             "relajado": 45,
             "feliz": 80,
