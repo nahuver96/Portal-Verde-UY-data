@@ -60,15 +60,70 @@
     {
       "id": "club-002",
       "name": "Club Arcadia",
-      "enabled": false,
+      "enabled": true,
       "logoUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Arcadia/perfil.png",
       "department": "Montevideo",
       "phone": "+598 97 593 701",
       "openingTime": "09:00",
       "closingTime": "18:00",
       "varieties": [
-        {
+         {
           "id": "variety-1",
+          "name": "Gelato 33",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Arcadia/variedades/gelato-33.png",
+          "type": "Sativa",
+          "effects": {
+            "relajado": 35,
+            "feliz": 95,
+            "creativo": 85
+          }
+        },
+        {
+          "id": "variety-2",
+          "name": "Head Punch",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Arcadia/variedades/head-punch.png",
+          "type": "Sativa",
+          "effects": {
+            "relajado": 35,
+            "feliz": 95,
+            "creativo": 85
+          }
+        },
+        {
+          "id": "variety-3",
+          "name": "Obama's Dog",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Arcadia/variedades/obamas-dog.png",
+          "type": "Sativa",
+          "effects": {
+            "relajado": 35,
+            "feliz": 95,
+            "creativo": 85
+          }
+        },
+        {
+          "id": "variety-4",
+          "name": "Suguz",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Arcadia/variedades/suguz.png",
+          "type": "Sativa",
+          "effects": {
+            "relajado": 35,
+            "feliz": 95,
+            "creativo": 85
+          }
+        },
+        {
+          "id": "variety-5",
+          "name": "Tangi",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Arcadia/variedades/tangi.png",
+          "type": "Sativa",
+          "effects": {
+            "relajado": 35,
+            "feliz": 95,
+            "creativo": 85
+          }
+        },
+        {
+          "id": "variety-6",
           "name": "24K Gold",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Arcadia/variedades/24K-gold.png",
           "type": "Sativa",
@@ -79,7 +134,7 @@
           }
         },
         {
-          "id": "variety-2",
+          "id": "variety-7",
           "name": "Cookies",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Arcadia/variedades/cookies.png",
           "type": "Indica",
