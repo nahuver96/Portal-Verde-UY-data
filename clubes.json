@@ -272,7 +272,7 @@
     {
       "id": "club-005",
       "name": "Club Sacramento",
-      "enabled": false,
+      "enabled": true,
       "logoUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Sacramento/perifl.png",
       "department": "Colonia",
       "phone": "+598 92 764 381",
