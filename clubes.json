@@ -69,8 +69,8 @@
       "varieties": [
         {
           "id": "variety-1",
-          "name": "Super Buff Cherry",
-          "imageUrl": "https://www.flowerpower.mk/images/strains/super-buff-cherry.png",
+          "name": "24K Gold",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Arcadia/variedades/24K-gold.png",
           "type": "Sativa",
           "effects": {
             "relajado": 35,
@@ -80,8 +80,8 @@
         },
         {
           "id": "variety-2",
-          "name": "Cheese Cake",
-          "imageUrl": "https://www.flowerpower.mk/images/strains/cheese-cake.png",
+          "name": "Cookies",
+          "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Arcadia/variedades/cookies.png",
           "type": "Indica",
           "effects": {
             "relajado": 20,
