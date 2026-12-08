@@ -271,34 +271,100 @@
     },
     {
       "id": "club-005",
-      "name": "Club María Bonita",
+      "name": "Club Sacramento",
       "enabled": false,
-      "logoUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Maria%20Bonita/profile.png",
-      "department": "Canelones",
-      "phone": "+598 99 000 000",
-      "openingTime": "10:00",
-      "closingTime": "21:00",
+      "logoUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Sacramento/perifl.png",
+      "department": "Colonia",
+      "phone": "+598 92 764 381",
+      "openingTime": "09:00",
+      "closingTime": "18:00",
       "varieties": [
         {
           "id": "variety-1",
-          "name": "Apple Fritter",
-          "imageUrl": "https://www.flowerpower.mk/images/strains/apple-fritter.png",
-          "type": "Sativa",
+          "name": "24K Gold",
+          "imageUrl": "",
+          "type": "60% Indica/40% Sativa",
           "effects": {
-            "relajado": 35,
-            "feliz": 95,
-            "creativo": 85
+            "relajado": 72,
+            "feliz": 63,
+            "creativo": 45
           }
         },
         {
           "id": "variety-2",
-          "name": "White Runtz",
-          "imageUrl": "https://www.flowerpower.mk/images/strains/white-runtz.png",
-          "type": "Indica",
+          "name": "Tropicana",
+          "imageUrl": "",
+          "type": "30% Indica/70% Sativaa",
           "effects": {
-            "relajado": 20,
-            "feliz": 90,
-            "creativo": 95
+            "relajado": 58,
+            "feliz": 78,
+            "creativo": 62
+          }
+        },
+        {
+          "id": "variety-3",
+          "name": "Where's My Bike",
+          "imageUrl": "",
+          "type": "20% Indica/80% Sativa",
+          "effects": {
+            "relajado": 42,
+            "feliz": 76,
+            "creativo": 68
+          }
+        },
+        {
+          "id": "variety-4",
+          "name": "Tropicana x Runtz",
+          "imageUrl": "",
+          "type": "Equilibrada",
+          "effects": {
+            "relajado": 62,
+            "feliz": 80,
+            "creativo": 68
+          }
+        },
+        {
+          "id": "variety-5",
+          "name": "Chocolatina",
+          "imageUrl": "",
+          "type": "70% Indica/30% Sativa",
+          "effects": {
+            "relajado": 68,
+            "feliz": 76,
+            "creativo": 52
+          }
+        },
+        {
+          "id": "variety-6",
+          "name": "Super Sour",
+          "imageUrl": "",
+          "type": "15% Indica/85% Sativa",
+          "effects": {
+            "relajado": 32,
+            "feliz": 75,
+            "creativo": 78
+          }
+        },
+        {
+          "id": "variety-7",
+          "name": "Cream Star Daughter",
+          "imageUrl": "",
+          "type": "70% Indica/30% Sativa",
+          "effects": {
+            "relajado": 75,
+            "feliz": 70,
+            "creativo": 40
+          }
+        },
+        {
+          "id": "variety-8",
+          "name": "Miracle Angel Cookies",
+          "imageUrl": "",
+          "type": "Equilibrada",
+          "effects": {
+            "relajado": 68,
+            "feliz": 74,
+            "creativo": 65
           }
         }
       ]
