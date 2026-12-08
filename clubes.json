@@ -59,13 +59,13 @@
     },
     {
       "id": "club-002",
-      "name": "Club 73 Micras",
+      "name": "Club Arcadia",
       "enabled": false,
-      "logoUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%2073%20Micras/perfil.png",
+      "logoUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Arcadia/perfil.png",
       "department": "Montevideo",
-      "phone": "+598 99 000 000",
-      "openingTime": "11:00",
-      "closingTime": "21:00",
+      "phone": "+598 97 593 701",
+      "openingTime": "09:00",
+      "closingTime": "18:00",
       "varieties": [
         {
           "id": "variety-1",
