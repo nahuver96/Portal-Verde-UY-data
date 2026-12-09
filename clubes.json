@@ -15,7 +15,7 @@
           "id": "variety-1",
           "name": "25K",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Griffin/variedades/25K.png",
-          "type": "60% Indica / 40% Sativa",
+          "type": "60% Índica / 40% Sativa",
           "effects": {
             "relajado": 72,
             "feliz": 63,
@@ -26,7 +26,7 @@
           "id": "variety-2",
           "name": "Peach",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Griffin/variedades/peach.png",
-          "type": "60% Indica / 40% Sativa",
+          "type": "60% Índica / 40% Sativa",
           "effects": {
             "relajado": 72,
             "feliz": 74,
@@ -37,7 +37,7 @@
           "id": "variety-3",
           "name": "Tangie",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Griffin/variedades/tangie.png",
-          "type": "30% Indica / 70% Sativa",
+          "type": "30% Índica / 70% Sativa",
           "effects": {
             "relajado": 38,
             "feliz": 78,
@@ -48,7 +48,7 @@
           "id": "variety-4",
           "name": "Tropical",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Griffin/variedades/tropical.png",
-          "type": "40% Indica / 60% Sativa",
+          "type": "40% Índica / 60% Sativa",
           "effects": {
             "relajado": 45,
             "feliz": 78,
@@ -67,7 +67,7 @@
       "openingTime": "09:00",
       "closingTime": "18:00",
       "varieties": [
-         {
+        {
           "id": "variety-1",
           "name": "Gelato 33",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Arcadia/variedades/gelato-33.png",
@@ -93,7 +93,7 @@
           "id": "variety-3",
           "name": "Obama's Dog",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Arcadia/variedades/obamas-dog.png",
-          "type": "60% Indica / 40% Sativa",
+          "type": "60% Índica / 40% Sativa",
           "effects": {
             "relajado": 82,
             "feliz": 65,
@@ -115,7 +115,7 @@
           "id": "variety-5",
           "name": "Tangi",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Arcadia/variedades/tangi.png",
-          "type": "30% Indica / 70% Sativa",
+          "type": "30% Índica / 70% Sativa",
           "effects": {
             "relajado": 35,
             "feliz": 82,
@@ -126,7 +126,7 @@
           "id": "variety-6",
           "name": "24K Gold",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Arcadia/variedades/24K-gold.png",
-          "type": "60% Indica / 40% Sativa",
+          "type": "60% Índica / 40% Sativa",
           "effects": {
             "relajado": 35,
             "feliz": 95,
@@ -137,7 +137,7 @@
           "id": "variety-7",
           "name": "Cookies",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Arcadia/variedades/cookies.png",
-          "type": "60% Indica / 40% Sativa",
+          "type": "60% Índica / 40% Sativa",
           "effects": {
             "relajado": 76,
             "feliz": 80,
@@ -160,7 +160,7 @@
           "id": "variety-1",
           "name": "Cherrywanna",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Sea%20of%20Green/variedades/cherrywanna.png",
-          "type": "65% Indica / 35% Sativa",
+          "type": "65% Índica / 35% Sativa",
           "effects": {
             "relajado": 80,
             "feliz": 65,
@@ -171,7 +171,7 @@
           "id": "variety-2",
           "name": "Ice Cream Cake",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Sea%20of%20Green/variedades/icecream-cake.png",
-          "type": "75% Indica / 25% Sativa",
+          "type": "75% Índica / 25% Sativa",
           "effects": {
             "relajado": 85,
             "feliz": 72,
@@ -182,7 +182,7 @@
           "id": "variety-3",
           "name": "Kong's Krush",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Sea%20of%20Green/variedades/kongs-krush.png",
-          "type": "60% Indica / 40% Sativa",
+          "type": "60% Índica / 40% Sativa",
           "effects": {
             "relajado": 82,
             "feliz": 68,
@@ -193,7 +193,7 @@
           "id": "variety-4",
           "name": "Mind Flayer",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Sea%20of%20Green/variedades/mind-flayer.png",
-          "type": "60% Indica / 40% Sativa",
+          "type": "60% Índica / 40% Sativa",
           "effects": {
             "relajado": 78,
             "feliz": 65,
@@ -204,7 +204,7 @@
           "id": "variety-5",
           "name": "Tropicanna Cookies",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Sea%20of%20Green/variedades/tropicanna-cookies.png",
-          "type": "30% Indica / 70% Sativa",
+          "type": "30% Índica / 70% Sativa",
           "effects": {
             "relajado": 45,
             "feliz": 80,
@@ -227,7 +227,7 @@
           "id": "variety-1",
           "name": "24K Gold",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/24k-gold.png",
-          "type": "60% Indica / 40% Sativa",
+          "type": "60% Índica / 40% Sativa",
           "effects": {
             "relajado": 72,
             "feliz": 63,
@@ -238,7 +238,7 @@
           "id": "variety-2",
           "name": "Baywatch",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/baywatch.png",
-          "type": "80% Indica / 20% Sativa",
+          "type": "80% Índica / 20% Sativa",
           "effects": {
             "relajado": 80,
             "feliz": 65,
@@ -271,7 +271,7 @@
           "id": "variety-5",
           "name": "Obama's Dog",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/obamas-dog.png",
-          "type": "60% Indica / 40% Sativa",
+          "type": "60% Índica / 40% Sativa",
           "effects": {
             "relajado": 82,
             "feliz": 75,
@@ -282,7 +282,7 @@
           "id": "variety-6",
           "name": "Forbidden",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/forbidden.png",
-          "type": "70% Indica / 30% Sativa",
+          "type": "70% Índica / 30% Sativa",
           "effects": {
             "relajado": 80,
             "feliz": 68,
@@ -315,7 +315,7 @@
           "id": "variety-9",
           "name": "Where's My Bike",
           "imageUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Smoke%20Kings/variedades/where-my-bike.png",
-          "type": "20% Indica / 80% Sativa",
+          "type": "20% Índica / 80% Sativa",
           "effects": {
             "relajado": 42,
             "feliz": 76,
@@ -338,7 +338,7 @@
           "id": "variety-1",
           "name": "24K Gold",
           "imageUrl": "",
-          "type": "60% Indica / 40% Sativa",
+          "type": "60% Índica / 40% Sativa",
           "effects": {
             "relajado": 72,
             "feliz": 63,
@@ -349,7 +349,7 @@
           "id": "variety-2",
           "name": "Tropicana",
           "imageUrl": "",
-          "type": "30% Indica / 70% Sativaa",
+          "type": "30% Índica / 70% Sativaa",
           "effects": {
             "relajado": 58,
             "feliz": 78,
@@ -360,7 +360,7 @@
           "id": "variety-3",
           "name": "Where's My Bike",
           "imageUrl": "",
-          "type": "20% Indica / 80% Sativa",
+          "type": "20% Índica / 80% Sativa",
           "effects": {
             "relajado": 42,
             "feliz": 76,
@@ -382,7 +382,7 @@
           "id": "variety-5",
           "name": "Chocolatina",
           "imageUrl": "",
-          "type": "70% Indica / 30% Sativa",
+          "type": "70% Índica / 30% Sativa",
           "effects": {
             "relajado": 68,
             "feliz": 76,
@@ -393,7 +393,7 @@
           "id": "variety-6",
           "name": "Super Sour",
           "imageUrl": "",
-          "type": "15% Indica / 85% Sativa",
+          "type": "15% Índica / 85% Sativa",
           "effects": {
             "relajado": 32,
             "feliz": 75,
@@ -404,7 +404,7 @@
           "id": "variety-7",
           "name": "Cream Star Daughter",
           "imageUrl": "",
-          "type": "70% Indica / 30% Sativa",
+          "type": "70% Índica / 30% Sativa",
           "effects": {
             "relajado": 75,
             "feliz": 70,
@@ -420,6 +420,95 @@
             "relajado": 68,
             "feliz": 74,
             "creativo": 65
+          }
+        }
+      ]
+    },
+    {
+      "id": "club-006",
+      "name": "Club María Bonita",
+      "enabled": true,
+      "logoUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Maria%20Bonita/profile.png",
+      "department": "Canelones",
+      "phone": "",
+      "openingTime": "09:00",
+      "closingTime": "18:00",
+      "varieties": [
+        {
+          "id": "variety-1",
+          "name": "Cookies",
+          "imageUrl": "",
+          "type": "60% Índica / 40% Sativa",
+          "effects": {
+            "relajado": 76,
+            "feliz": 80,
+            "creativo": 55
+          }
+        },
+        {
+          "id": "variety-2",
+          "name": "24K",
+          "imageUrl": "",
+          "type": "60% Índica / 40% Sativa",
+          "effects": {
+            "relajado": 76,
+            "feliz": 80,
+            "creativo": 55
+          }
+        },
+        {
+          "id": "variety-3",
+          "name": "Suguz",
+          "imageUrl": "",
+          "type": "Equilibrada",
+          "effects": {
+            "relajado": 72,
+            "feliz": 76,
+            "creativo": 52
+          }
+        },
+        {
+          "id": "variety-4",
+          "name": "Lemon Skunk",
+          "imageUrl": "",
+          "type": "40% Índica / 60% Sativa",
+          "effects": {
+            "relajado": 55,
+            "feliz": 82,
+            "creativo": 70
+          }
+        },
+        {
+          "id": "variety-5",
+          "name": "Temptation",
+          "imageUrl": "",
+          "type": "Equilibrada",
+          "effects": {
+            "relajado": 65,
+            "feliz": 78,
+            "creativo": 58
+          }
+        },
+        {
+          "id": "variety-6",
+          "name": "Strawberry Banana",
+          "imageUrl": "",
+          "type": "70% Índica / 30% Sativa",
+          "effects": {
+            "relajado": 76,
+            "feliz": 82,
+            "creativo": 58
+          }
+        },
+        {
+          "id": "variety-7",
+          "name": "OG 18",
+          "imageUrl": "",
+          "type": "70% Índica / 30% Sativa",
+          "effects": {
+            "relajado": 80,
+            "feliz": 74,
+            "creativo": 48
           }
         }
       ]
