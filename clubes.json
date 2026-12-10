@@ -512,6 +512,73 @@
           }
         }
       ]
+    },
+    {
+      "id": "club-007",
+      "name": "Club Ammaccature",
+      "enabled": false,
+      "logoUrl": "https://raw.githubusercontent.com/nahuver96/Portal-Verde-UY-data/main/club_profiles/Club%20Ammaccature/perfil.png",
+      "department": "Montevideo",
+      "phone": "+598 96 098 647",
+      "openingTime": "A coordinar",
+      "closingTime": "",
+      "varieties": [
+        {
+          "id": "variety-1",
+          "name": "Gorilla Glue #4",
+          "imageUrl": "",
+          "type": "65% Índica / 35% Sativa",
+          "effects": {
+            "relajado": 85,
+            "feliz": 72,
+            "creativo": 40
+          }
+        },
+        {
+          "id": "variety-2",
+          "name": "Wedding Cake",
+          "imageUrl": "",
+          "type": "75% Índica / 25% Sativa",
+          "effects": {
+            "relajado": 78,
+            "feliz": 80,
+            "creativo": 45
+          }
+        },
+        {
+          "id": "variety-3",
+          "name": "Amnesia Haze",
+          "imageUrl": "",
+          "type": "20% Índica / 80% Sativa",
+          "effects": {
+            "relajado": 35,
+            "feliz": 85,
+            "creativo": 82
+          }
+        },
+        {
+          "id": "variety-4",
+          "name": "Blue Dream",
+          "imageUrl": "",
+          "type": "40% Índica / 60% Sativa",
+          "effects": {
+            "relajado": 55,
+            "feliz": 80,
+            "creativo": 74
+          }
+        },
+        {
+          "id": "variety-5",
+          "name": "Runtz",
+          "imageUrl": "",
+          "type": "Equilibrada",
+          "effects": {
+            "relajado": 68,
+            "feliz": 82,
+            "creativo": 64
+          }
+        }
+      ]
     }
   ]
 }
